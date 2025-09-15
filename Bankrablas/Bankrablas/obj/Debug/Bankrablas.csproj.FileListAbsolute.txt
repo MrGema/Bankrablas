@@ -1,0 +1,14 @@
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\bin\Debug\Bankrablas.exe.config
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\bin\Debug\Bankrablas.exe
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\bin\Debug\Bankrablas.pdb
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\obj\Debug\Bankrablas.csproj.AssemblyReference.cache
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\obj\Debug\Bankrablas.csproj.CoreCompileInputs.cache
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\obj\Debug\Bankrablas.exe
+C:\Users\marko\Desktop\Bankrablas\Bankrablas\obj\Debug\Bankrablas.pdb
+H:\Asztali\Bankrablas\Bankrablas\bin\Debug\Bankrablas.exe.config
+H:\Asztali\Bankrablas\Bankrablas\bin\Debug\Bankrablas.exe
+H:\Asztali\Bankrablas\Bankrablas\bin\Debug\Bankrablas.pdb
+H:\Asztali\Bankrablas\Bankrablas\obj\Debug\Bankrablas.csproj.AssemblyReference.cache
+H:\Asztali\Bankrablas\Bankrablas\obj\Debug\Bankrablas.csproj.CoreCompileInputs.cache
+H:\Asztali\Bankrablas\Bankrablas\obj\Debug\Bankrablas.exe
+H:\Asztali\Bankrablas\Bankrablas\obj\Debug\Bankrablas.pdb
